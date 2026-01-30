@@ -1,3 +1,12 @@
+"""
+Dashboard Bitácora personal
+Materia: Programación Orientada a Objetos
+Estudiante: Yuliana Rodríguez
+Descripción: Este dashboard funciona como una bitácora personal de la Semana 8 de 
+POO, donde registro de forma visual y progresiva los cambios realizados, los 
+avances diarios y las decisiones tomadas durante el desarrollo del proyecto.
+"""
+
 import os
 import subprocess
 

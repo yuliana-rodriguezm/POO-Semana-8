@@ -9,6 +9,7 @@ avances diarios y las decisiones tomadas durante el desarrollo del proyecto.
 
 import os
 import subprocess
+from datetime import datetime
 
 def mostrar_codigo(ruta_script):
     # Asegúrate de que la ruta al script es absoluta
@@ -51,8 +52,9 @@ def mostrar_menu():
         print("\n==============================")
         print("     BITÁCORA PERSONAL POO")
         print("==============================")
-        print("Fecha: 30 de enero de 2026\n")
-
+        fecha_actual = datetime.now().strftime("%d/%m/%Y")
+        print(f"Fecha: {fecha_actual}\n")
+        
         print("Actividad realizada:")
         print("Cloné el repositorio del proyecto de Programación Orientada a Objetos")
         print("y realicé las primeras modificaciones en el Dashboard.\n")

@@ -45,7 +45,26 @@ def mostrar_menu():
     }
 
     while True:
-        print("\nMenu Principal - Dashboard")
+        nombre = input("Ingresa tu nombre: ")
+        print(f"\nBienvenida, {nombre}\n")
+
+        print("\n==============================")
+        print("     BITÁCORA PERSONAL POO")
+        print("==============================")
+        print("Fecha: 30 de enero de 2026\n")
+
+        print("Actividad realizada:")
+        print("Cloné el repositorio del proyecto de Programación Orientada a Objetos")
+        print("y realicé las primeras modificaciones en el Dashboard.\n")
+
+        print("Aprendizaje:")
+        print("Comprendí que el dashboard es una base general que puedo adaptar")
+        print("a mi propio estilo sin cambiar toda su estructura.\n")
+
+        print("Dificultades:")
+        print("Al inicio tuve confusión con git init, pero entendí cómo funciona")
+        print("un repositorio clonado.\n")
+
         # Imprime las opciones del menú principal
         for key in unidades:
             print(f"{key} - {unidades[key]}")

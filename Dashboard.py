@@ -36,8 +36,10 @@ def ejecutar_codigo(ruta_script):
     except Exception as e:
         print(f"Ocurrió un error al ejecutar el código: {e}")
 
+# Cambio realizado: se refactorizó el dashboard para usar Programación Orientada a Objetos
 class Dashboard:
     def __init__(self):
+        # Cambio realizado: se centralizan las rutas y unidades como atributos de la clase
         self.ruta_base = os.path.dirname(__file__)
         self.unidades = {
             '1': 'Unidad 1',
@@ -45,6 +47,7 @@ class Dashboard:
         }
 
     def mostrar_menu(self):
+        # Cambio realizado: se personaliza el dashboard como bitácora personal del estudiante
         while True:
             nombre = input("Ingresa tu nombre: ")
             print(f"\nBienvenida, {nombre}\n")
@@ -82,6 +85,7 @@ class Dashboard:
             else:
                 print("Opción no válida. Por favor, intenta de nuevo.")
 
+    # Función heredada del código base, adaptada al uso de la clase Dashboard
     def mostrar_sub_menu(self, ruta_unidad):
         sub_carpetas = [f.name for f in os.scandir(ruta_unidad) if f.is_dir()]
 
@@ -105,6 +109,7 @@ class Dashboard:
                 except ValueError:
                     print("Opción no válida. Por favor, intenta de nuevo.")
 
+    # Permite visualizar y ejecutar scripts desde el dashboard
     def mostrar_scripts(self, ruta_sub_carpeta):
         scripts = [f.name for f in os.scandir(ruta_sub_carpeta) if f.is_file() and f.name.endswith('.py')]
 
